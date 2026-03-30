@@ -1,0 +1,269 @@
+/* Reset & Base */
+*, *::before, *::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: 'Segoe UI', system-ui, -apple-system, sans-serif;
+  background: #f0f2f5;
+  color: #1a1a2e;
+  line-height: 1.6;
+  min-height: 100vh;
+}
+
+/* Layout */
+.container {
+  max-width: 800px;
+  margin: 0 auto;
+  padding: 2rem 1rem;
+}
+
+/* Header */
+header {
+  text-align: center;
+  margin-bottom: 2.5rem;
+}
+
+header h1 {
+  font-size: 2.2rem;
+  font-weight: 700;
+  color: #16213e;
+  letter-spacing: -0.5px;
+}
+
+header .subtitle {
+  color: #555;
+  margin-top: 0.3rem;
+  font-size: 1rem;
+}
+
+/* Cards */
+.card {
+  background: #fff;
+  border-radius: 12px;
+  padding: 1.5rem;
+  margin-bottom: 1.5rem;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.07);
+}
+
+.card h2 {
+  font-size: 1.1rem;
+  font-weight: 600;
+  color: #16213e;
+  margin-bottom: 1rem;
+  padding-bottom: 0.5rem;
+  border-bottom: 1px solid #eee;
+}
+
+/* Status indicator */
+.status-indicator {
+  display: inline-block;
+  padding: 0.35rem 0.9rem;
+  border-radius: 20px;
+  font-size: 0.9rem;
+  font-weight: 500;
+  background: #eee;
+  color: #555;
+  margin-bottom: 1rem;
+}
+
+.status-indicator.ok {
+  background: #d4edda;
+  color: #155724;
+}
+
+.status-indicator.error {
+  background: #f8d7da;
+  color: #721c24;
+}
+
+/* Buttons */
+.btn {
+  display: inline-block;
+  padding: 0.55rem 1.25rem;
+  border: none;
+  border-radius: 8px;
+  font-size: 0.9rem;
+  font-weight: 500;
+  cursor: pointer;
+  background: #e9ecef;
+  color: #333;
+  transition: background 0.15s, transform 0.1s;
+}
+
+.btn:hover {
+  background: #dee2e6;
+}
+
+.btn:active {
+  transform: scale(0.97);
+}
+
+.btn-primary {
+  background: #0f3460;
+  color: #fff;
+}
+
+.btn-primary:hover {
+  background: #16213e;
+}
+
+.placeholder {
+  color: #888;
+  font-size: 0.9rem;
+  font-style: italic;
+}
+
+/* Badge */
+.badge {
+  display: inline-block;
+  background: #0f3460;
+  color: #fff;
+  font-size: 0.72rem;
+  font-weight: 700;
+  padding: 0.15rem 0.5rem;
+  border-radius: 20px;
+  vertical-align: middle;
+  margin-left: 0.4rem;
+}
+
+/* Event log */
+.event-log {
+  max-height: 320px;
+  overflow-y: auto;
+  background: #f8f9fa;
+  border-radius: 8px;
+  padding: 0.75rem;
+}
+
+.event-entry {
+  display: flex;
+  flex-direction: column;
+  gap: 0.2rem;
+  padding: 0.6rem 0.75rem;
+  border-radius: 6px;
+  background: #fff;
+  border-left: 4px solid #0f3460;
+  margin-bottom: 0.5rem;
+  font-size: 0.85rem;
+}
+
+.event-entry .event-meta {
+  display: flex;
+  gap: 0.6rem;
+  flex-wrap: wrap;
+  align-items: center;
+}
+
+.event-entry .event-time {
+  color: #888;
+  font-size: 0.78rem;
+}
+
+.event-entry .event-type {
+  font-weight: 700;
+  font-size: 0.78rem;
+  padding: 0.1rem 0.45rem;
+  border-radius: 4px;
+  background: #e9ecef;
+}
+
+.event-entry .event-type.face  { background: #cce5ff; color: #004085; }
+.event-entry .event-type.qrcode { background: #d4edda; color: #155724; }
+.event-entry .event-type.card  { background: #fff3cd; color: #856404; }
+
+.event-entry .event-device {
+  color: #555;
+}
+
+.event-entry .event-data {
+  font-family: 'Consolas', monospace;
+  color: #333;
+  word-break: break-all;
+}
+
+/* List manager */
+.list-add-row {
+  display: flex;
+  gap: 0.5rem;
+  margin-bottom: 0.75rem;
+  flex-wrap: wrap;
+}
+
+.list-add-row input {
+  flex: 1;
+  min-width: 120px;
+  padding: 0.5rem 0.75rem;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  font-size: 0.9rem;
+  outline: none;
+  transition: border-color 0.15s;
+}
+
+.list-add-row input:focus {
+  border-color: #0f3460;
+}
+
+.list-error {
+  font-size: 0.85rem;
+  color: #721c24;
+  background: #f8d7da;
+  border: 1px solid #f5c6cb;
+  border-radius: 6px;
+  padding: 0.4rem 0.75rem;
+  margin-bottom: 0.6rem;
+}
+
+.hidden { display: none; }
+
+.entry-list {
+  display: flex;
+  flex-direction: column;
+  gap: 0.4rem;
+  max-height: 260px;
+  overflow-y: auto;
+}
+
+.entry-row {
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+  background: #f8f9fa;
+  border-radius: 6px;
+  padding: 0.5rem 0.75rem;
+  font-size: 0.88rem;
+}
+
+.entry-row .entry-value {
+  font-family: 'Consolas', monospace;
+  font-weight: 600;
+  flex: 1;
+  word-break: break-all;
+}
+
+.entry-row .entry-label {
+  color: #666;
+  font-size: 0.82rem;
+}
+
+.btn-danger {
+  background: #f8d7da;
+  color: #721c24;
+  padding: 0.3rem 0.7rem;
+  font-size: 0.8rem;
+}
+
+.btn-danger:hover {
+  background: #f5c6cb;
+}
+
+/* Footer */
+footer {
+  text-align: center;
+  margin-top: 2rem;
+  color: #999;
+  font-size: 0.85rem;
+}

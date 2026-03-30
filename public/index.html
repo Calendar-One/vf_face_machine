@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>VF Face Machine</title>
+  <link rel="stylesheet" href="/css/style.css" />
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1>VF Face Machine</h1>
+      <p class="subtitle">Node.js + Express Demo</p>
+    </header>
+
+    <main>
+      <!-- Webhook log -->
+      <section class="card">
+        <h2>Webhook Events <span id="event-count" class="badge">0</span></h2>
+        <p class="placeholder" style="margin-bottom:0.75rem;font-size:0.85rem;">
+          POST <code>/api/webhook</code> — receives face / QR code / card swipe events from devices.
+        </p>
+        <div id="event-log" class="event-log">
+          <p class="placeholder">No events yet. Waiting for incoming webhook data...</p>
+        </div>
+        <button id="btn-clear-log" class="btn" style="margin-top:0.75rem;">Clear Log</button>
+      </section>
+
+      <!-- Status card -->
+      <section class="card" id="status-card">
+        <h2>API Status</h2>
+        <div id="status-indicator" class="status-indicator">Checking...</div>
+        <button id="btn-check-status" class="btn">Check Status</button>
+      </section>
+
+      <!-- QR Code list -->
+      <section class="card">
+        <h2>QR Codes <span id="qr-count" class="badge">0</span></h2>
+        <div class="list-add-row">
+          <input type="text" id="qr-value" placeholder="QR code value" />
+          <input type="text" id="qr-label" placeholder="Label (optional)" />
+          <button id="btn-add-qr" class="btn btn-primary">Add</button>
+        </div>
+        <div id="qr-error" class="list-error hidden"></div>
+        <div id="qr-list" class="entry-list">
+          <p class="placeholder">No QR codes added yet.</p>
+        </div>
+      </section>
+
+      <!-- Card Number list -->
+      <section class="card">
+        <h2>Card Numbers <span id="card-count" class="badge">0</span></h2>
+        <div class="list-add-row">
+          <input type="text" id="card-value" placeholder="Card number" />
+          <input type="text" id="card-label" placeholder="Label (optional)" />
+          <button id="btn-add-card" class="btn btn-primary">Add</button>
+        </div>
+        <div id="card-error" class="list-error hidden"></div>
+        <div id="card-list" class="entry-list">
+          <p class="placeholder">No card numbers added yet.</p>
+        </div>
+      </section>
+
+    </main>
+
+    <footer>
+      <p>VF Face Machine &copy; 2026</p>
+    </footer>
+  </div>
+
+  <script src="/js/app.js"></script>
+</body>
+</html>
